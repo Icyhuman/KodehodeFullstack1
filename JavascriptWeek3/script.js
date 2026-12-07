@@ -92,7 +92,7 @@ let combinedAge = 0;
 for (let person of people) {
   if (person.name === "Otto") {
     //console.log("Screw this guy in particular"); //teehee
-    continue;
+    null;
   } else {
     //All the requested conversions, one by one
     person.city = cities[Math.floor(Math.random() * cities.length)];
@@ -132,7 +132,7 @@ diceRoller(5, 20) skal returnere et array med 5 tilfeldige tall fra 1-20.
 ******************************************************************************/
 
 // Skriv koden for oppgave 2 her
-function diceRoller(dice, sides) {
+function diceRoller(dice, sides = 6) {
   let rolls = []; //Output array to save the rolls
   for (let i = 0; i < dice; i++) {
     let roll = Math.floor(Math.random() * sides) + 1; //Roll the dice
