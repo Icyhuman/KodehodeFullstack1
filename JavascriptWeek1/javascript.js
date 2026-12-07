@@ -127,7 +127,7 @@ at betingelsen din fungerer som den skal.
 const userMale = false;
 
 // Skriv koden for oppgave 5 her
-userIsLoggedIn?nul:console.warn("The user failed to log in back in task 4. I wasn't told to account for that, so I'm just gonna print a warning and continue lol.")
-let userTitle
-userMale?userTitle="Mr.":userTitle="Mrs."
+userIsLoggedIn?null:console.warn("The user failed to log in back in task 4. I wasn't told to account for that, so I'm just gonna print a warning and continue lol.")
+
+const userTitle = userMale?"Mr.":"Mrs."
 console.log("Hello, "+userTitle+" "+userName)
