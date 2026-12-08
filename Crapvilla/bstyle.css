@@ -1,0 +1,17 @@
+header{
+  border-bottom: solid var(--strong-yellow) 5px;
+  background-color: var(--offwhite);
+}
+#headline h2{
+  background-color: var(--weak-yellow);
+  color: var(--dark-yellow);
+}
+footer{
+  background-color: var(--dark-yellow);
+}
+.footerBox {
+  background-color: var(--weak-yellow);
+}
+#copyright{
+  color: white;
+}

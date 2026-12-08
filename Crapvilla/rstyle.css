@@ -1,0 +1,41 @@
+header{
+  border-bottom: solid var(--strong-green) 5px;
+  background-color: var(--offwhite);
+}
+#headline h2{
+  background-color: var(--weak-green);
+  color: var(--dark-green);
+}
+footer{
+  background-color: var(--dark-green);
+}
+.footerBox {
+  background-color: var(--weak-green);
+}
+#copyright{
+  color: white;
+}
+
+.reviews{
+  display: flex;
+  /*flex-direction: column;*/
+  flex-wrap: wrap;
+  /*max-height: 40rem;*/
+}
+.review{
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  display: inline-block;
+  border: 10px solid var(--strong-green);
+  padding: 0.75rem;
+  border-radius: 1.5rem;
+  height: fit-content;
+  margin: 0.5rem;
+}
+
+textarea{
+  width: 20rem;
+  height: 7rem;
+}

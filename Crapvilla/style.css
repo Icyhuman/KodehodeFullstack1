@@ -56,6 +56,15 @@
   src: url(fonts/appopaint-Regular.otf) format("opentype");
 }
 
+h1 , h2, h3, h4{
+  font-family: "Appo";
+}
+p, label{
+  font-family: "Tsukimi";
+}
+h1{width: 100%;
+text-align: center;}
+
 #navbar{
   list-style: none;
   display: flex;
@@ -99,11 +108,11 @@
   border-color: var(--strong-blue);
   outline-color: var(--strong-blue);
 }
-#navbar li a{
+#navbar a{
   text-decoration: none;
   color: var(--dark-text);
 }
-#navbar li a p{
+#navbar a li p{
   font-size: 1.5rem;
   font-family: "Appo";
 }
@@ -116,7 +125,7 @@ header{
   border-bottom: solid var(--strong-red) 5px;
   background-color: var(--offwhite);
 }
-h2{
+#headline h2{
   font-size: 4rem;
   padding: 5px;
   background-color: var(--weak-red);
@@ -124,9 +133,6 @@ h2{
   font-family: "Appo";
   position: relative;
   z-index: 10;
-}
-p{
-  font-family: "Tsukimi";
 }
 
 footer{
@@ -146,4 +152,25 @@ footer{
   width: 100%;
   text-align: center;
   color: white;
+}
+
+#hero{
+  background-image: url(imgs/heroimg.jpg);
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 500px;
+}
+#herotext{
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--weak-red);
+  border: 10px solid var(--strong-red);
+  padding: 0.75rem;
+  border-radius: 1.5rem;
+  height: fit-content;
+  margin: 0.5rem;
 }
