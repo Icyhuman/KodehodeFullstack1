@@ -1,13 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
 :root {
   /* colors */
-  --primary-color: #0ea5a4;
-  --secondary-color: #22c55e;
-  --accent-color: #0284c7;
-  --dark-color: #064e3b;
-  --light-bg: #f0fdfa;
+  --strong-red: rgb(255, 0, 0);
+  --weak-red: rgb(255, 224, 224);
+  --dark-red: rgb(152, 0, 0);
+
+  --strong-yellow: rgb(255, 251, 0);
+  --weak-yellow: rgb(254, 250, 208);
+  --dark-yellow: rgb(168, 160, 0);
+
+  --strong-green: rgb(0, 255, 42);
+  --weak-green: rgb(224, 255, 211);
+  --dark-green: rgb(0, 152, 0);
+
+  --strong-blue: rgb(25, 0, 255);
+  --weak-blue: rgb(215, 231, 255);
+  --dark-blue: rgb(0, 0, 152);
+
+  --offwhite: #fdfbf0;
   --light-section-bg: #ecfeff;
   --white: #ffffff;
-  --text-color: #1f2937;
+  --dark-text: #1f2937;
   --border-color: #e5e7eb;
 
   /* spacing */
@@ -28,4 +45,105 @@
   --radius: 0.625rem;
   
   scroll-behavior: smooth;
+}
+
+@font-face {
+  font-family: "Tsukimi";
+  src: url(fonts/TsukimiRounded-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: "Appo";
+  src: url(fonts/appopaint-Regular.otf) format("opentype");
+}
+
+#navbar{
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  flex-grow: 2;
+  z-index: 1;
+  position: relative;
+}
+#navbar li{
+  border-style: solid;
+  border-width: 5px;
+  padding: 0.4rem;
+  border-radius: 1.2rem;
+  transition-duration: 2s;
+  outline-style: solid;
+  outline-width: 5px;
+  z-index: 10;
+  position: relative;
+}
+#navbar li:hover{
+  outline-width: 100vw;
+  z-index: 1;
+}
+#about{
+  background-color: var(--weak-red);
+  border-color: var(--strong-red);
+  outline-color: var(--strong-red);
+}
+#booking{
+  background-color: var(--weak-yellow);
+  border-color: var(--strong-yellow);
+  outline-color: var(--strong-yellow);
+}
+#reviews{
+  background-color: var(--weak-green);
+  border-color: var(--strong-green);
+  outline-color: var(--strong-green);
+}
+#gallery{
+  background-color: var(--weak-blue);
+  border-color: var(--strong-blue);
+  outline-color: var(--strong-blue);
+}
+#navbar li a{
+  text-decoration: none;
+  color: var(--dark-text);
+}
+#navbar li a p{
+  font-size: 1.5rem;
+  font-family: "Appo";
+}
+header{
+  display: flex;
+  overflow: hidden;
+  padding: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: solid var(--strong-red) 5px;
+  background-color: var(--offwhite);
+}
+h2{
+  font-size: 4rem;
+  padding: 5px;
+  background-color: var(--weak-red);
+  color: var(--dark-red);
+  font-family: "Appo";
+  position: relative;
+  z-index: 10;
+}
+p{
+  font-family: "Tsukimi";
+}
+
+footer{
+  background-color: var(--dark-red);
+  padding: 10px;
+}
+#footerInfo{
+  display: flex;
+  gap: 2%;
+}
+.footerBox {
+  background-color: var(--weak-red);
+  width: 50%;
+  padding: 5px;
+}
+#copyright{
+  width: 100%;
+  text-align: center;
+  color: white;
 }
