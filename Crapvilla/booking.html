@@ -40,6 +40,7 @@
   </header>
   <main>
     <h1>Book en dag hos oss!</h1>
+    <div id="bookcont">
     <div id="calendarbox">
         <h2>Faketember 2042</h2>
     <div id="calendar"></div>
@@ -48,18 +49,23 @@
         <form action="">
             <label for="date">Velg dato:</label>
             <input type="date" name="date" id="date">
+            <br>
             <label for="artform">Velg kunstform:</label>
                 <select id="artform" name="artform">
                 <option value="mosaikk kunst">mosaikk kunst - 400kr</option>
                 <option value="akvarellmaling">akvarellmaling - 200kr</option>
                 <option value="lerretsmaling">lerretsmaling - 300kr</option>
                 </select>
+            <br>
             <label for="amount">Antall personer:</label>
             <input type="number" name="amount" id="amount" placeholder="1">
+            <br>
             <label for="email">E-post:</label>
             <input type="email" name="email" id="email" placeholder="Jerma@rightclick.gg">
+            <br>
             <button>Reserver din time</button>
         </form>
+    </div>
     </div>
   </main>
   <footer>

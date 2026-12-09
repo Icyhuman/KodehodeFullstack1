@@ -239,4 +239,4 @@ footer{
   text-align: end;
   font-style: italic;
 }
-#comingsoon{margin-left: 1rem;}
+#comingsoon{margin-left: 1rem;position: relative;z-index: 10;background-color: white;}

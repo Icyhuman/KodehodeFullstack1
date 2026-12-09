@@ -1,17 +1,44 @@
-header{
+header {
   border-bottom: solid var(--strong-blue) 5px;
   background-color: var(--offwhite);
 }
-#headline h2{
+#headline h2 {
   background-color: var(--weak-blue);
   color: var(--dark-blue);
 }
-footer{
+footer {
   background-color: var(--dark-blue);
 }
 .footerBox {
   background-color: var(--weak-blue);
 }
-#copyright{
+#copyright {
   color: white;
+}
+
+#gallerybox{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.gallerypiece {
+  width: 20rem;
+  height: 30rem;
+  overflow: hidden;
+  position: relative;
+}
+.gallerypiece img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.gallerypiece p {
+  position: absolute;
+  padding-top: 1rem;
+  bottom: 0%;
+  width: 100%;
+  text-align: center;
+  vertical-align: bottom;
+  color: white;
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 1), rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
 }

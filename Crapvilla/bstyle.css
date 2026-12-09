@@ -46,3 +46,20 @@ footer{
   font-family: "Tsukimi";
   background-color: var(--weak-blue);
 }
+
+#bookcont{
+  display: flex;
+  position: relative;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+#calendarbox{
+  position: relative;
+}
+#bookingform{
+  position: relative;
+  width: 20rem;
+  height: 20rem;
+  border: 2px solid red;
+}
