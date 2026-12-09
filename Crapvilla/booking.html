@@ -39,7 +39,28 @@
     </ul>
   </header>
   <main>
-    
+    <h1>Book en dag hos oss!</h1>
+    <div id="calendarbox">
+        <h2>Faketember 2042</h2>
+    <div id="calendar"></div>
+    </div>
+    <div id="bookingform">
+        <form action="">
+            <label for="date">Velg dato:</label>
+            <input type="date" name="date" id="date">
+            <label for="artform">Velg kunstform:</label>
+                <select id="artform" name="artform">
+                <option value="mosaikk kunst">mosaikk kunst - 400kr</option>
+                <option value="akvarellmaling">akvarellmaling - 200kr</option>
+                <option value="lerretsmaling">lerretsmaling - 300kr</option>
+                </select>
+            <label for="amount">Antall personer:</label>
+            <input type="number" name="amount" id="amount" placeholder="1">
+            <label for="email">E-post:</label>
+            <input type="email" name="email" id="email" placeholder="Jerma@rightclick.gg">
+            <button>Reserver din time</button>
+        </form>
+    </div>
   </main>
   <footer>
     <div id="footerInfo" style="display: flex">
@@ -98,6 +119,24 @@
     </div>
     <p id="copyright">© CRAFTSVILLA 2026</p>
   </footer>
+  <script>
+    const cal=document.querySelector("#calendar")
+    for(let i=1;i<32;i++){
+        const day = document.createElement("div")
+        day.classList.add("day")
+        day.innerText=i
+        cal.appendChild(day)
+        const status = document.createElement("div")
+        if(Math.random()<0.5){
+            status.classList.add("busy")
+            status.innerText="Opptatt"
+        }else{
+            status.classList.add("free")
+            status.innerText="Ledig"
+        }
+        day.appendChild(status)
+    }
+  </script>
 </body>
 
 </html>
