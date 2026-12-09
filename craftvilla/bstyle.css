@@ -1,34 +1,35 @@
-header{
+header {
   border-bottom: solid var(--strong-yellow) 5px;
   background-color: var(--offwhite);
 }
-#headline h2{
+#headline h2 {
   background-color: var(--weak-yellow);
   color: var(--dark-yellow);
 }
-footer{
+footer {
   background-color: var(--dark-yellow);
 }
 .footerBox {
   background-color: var(--weak-yellow);
 }
-#copyright{
+#copyright {
   color: white;
 }
 
-#calendar{
+#calendar {
   display: grid;
   grid-template-columns: repeat(7, min-content);
+  border: 3px solid black;
 }
-.day{
-  width: 4rem;
-  height: 4rem;
-  border: 3px solid red;
+.day {
+  width: 6rem;
+  height: 6rem;
+  border: 3px solid black;
   font-family: "Tsukimi";
   position: relative;
 }
 
-.busy{
+.busy {
   position: absolute;
   width: 100%;
   height: 50%;
@@ -37,7 +38,7 @@ footer{
   font-family: "Tsukimi";
   background-color: var(--weak-red);
 }
-.free{
+.free {
   position: absolute;
   width: 100%;
   height: 50%;
@@ -47,19 +48,34 @@ footer{
   background-color: var(--weak-blue);
 }
 
-#bookcont{
+#bookcont {
   display: flex;
   position: relative;
   justify-content: space-around;
   align-items: center;
   flex-wrap: wrap;
 }
-#calendarbox{
+#calendarbox {
   position: relative;
 }
-#bookingform{
+#bookingform {
   position: relative;
-  width: 20rem;
-  height: 20rem;
-  border: 2px solid red;
+  width: fit-content;
+  height: fit-content;
+  border-radius: 20px;
+  border-width: 10px;
+  border-style: solid;
+  padding: 1rem;
+}
+
+#bookingform button {
+  margin-block: 0.5rem;
+  font-family: "Tsukimi";
+  width: 100%;
+  height: 2rem;
+  font-weight: bold;
+}
+label {
+  display: block;
+  margin-top: 0.5rem;
 }

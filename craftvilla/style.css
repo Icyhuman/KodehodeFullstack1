@@ -21,28 +21,11 @@
   --weak-blue: rgb(215, 231, 255);
   --dark-blue: rgb(0, 0, 152);
 
-  --offwhite: #fdfbf0;
-  --light-section-bg: #ecfeff;
-  --white: #ffffff;
-  --dark-text: #1f2937;
-  --border-color: #e5e7eb;
+  --offwhite: rgb(255, 250, 234);
 
-  /* spacing */
-  --space-small: 0.5rem;
-  --space-medium: 1rem;
-  --space-large: 2rem;
-  --space-xl: 2.5rem;
-  --space-section: 3.75rem;
-
-  /* font sizes */
-  --text-small: 0.875rem;
-  --text-base: 1rem;
-  --text-medium: 1.25rem;
-  --text-large: 1.875rem;
-  --text-xl: 2.5rem;
-
-  /* other */
-  --radius: 0.625rem;
+  --main-headers: 2rem;
+  --sub-headers: 1.5rem;
+  --main-text: 1rem;
   
   scroll-behavior: smooth;
 }
@@ -55,12 +38,21 @@
   font-family: "Appo";
   src: url(fonts/appopaint-Regular.otf) format("opentype");
 }
-
+body{
+  background-color: var(--offwhite);
+}
+h1{
+  font-size: var(--main-headers);
+}
+h2, h3{
+  font-size: var(--sub-headers);
+}
 h1 , h2, h3, h4{
   font-family: "Appo";
 }
 p, label{
   font-family: "Tsukimi";
+  font-size: var(--main-text);
 }
 h1{width: 100%;
 text-align: center;}
