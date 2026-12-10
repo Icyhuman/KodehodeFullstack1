@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="rstyle.css">
   <title>CRAFTSVILLA</title>
   <script src="hovercolors.js" defer></script>
+  <script src="libs/masonry.js"></script>
 </head>
 
 <body>
@@ -44,6 +45,7 @@
         Fornøyde kunder!
     </h1>
     <hr>
+    <!--Using Masonry by David DeSandro. See libs/masonry.js for license information-->
     <div class="reviews">
     <article class="review hoverColor red">
         <label for="name">Navn:</label>
@@ -153,6 +155,11 @@
     </div>
     <p id="copyright">© CRAFTSVILLA 2026</p>
   </footer>
+  <script>var elem = document.querySelector('.reviews');
+var msnry = new Masonry( elem, {
+  // options
+  itemSelector: '.review'
+});</script>
 </body>
 
 </html>
